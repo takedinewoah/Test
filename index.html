@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — Location de Voiture Premium</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">◆</span>
+        AURA
+      </a>
+      <ul class="nav__links">
+        <li><a href="#fleet">Flotte</a></li>
+        <li><a href="#why">Pourquoi nous</a></li>
+        <li><a href="#process">Comment ça marche</a></li>
+        <li><a href="#testimonials">Avis</a></li>
+      </ul>
+      <a href="#booking" class="btn btn--nav">Réserver</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="nav__mobile" id="mobileMenu">
+      <ul>
+        <li><a href="#fleet" class="mobile-link">Flotte</a></li>
+        <li><a href="#why" class="mobile-link">Pourquoi nous</a></li>
+        <li><a href="#process" class="mobile-link">Comment ça marche</a></li>
+        <li><a href="#testimonials" class="mobile-link">Avis</a></li>
+        <li><a href="#booking" class="mobile-link btn btn--primary" style="display:inline-block;margin-top:1rem;">Réserver</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="badge-dot"></span>
+        Location premium · Paris & Île-de-France
+      </div>
+      <h1 class="hero__title">
+        Conduisez<br/>
+        <em>l'exception</em>
+      </h1>
+      <p class="hero__sub">
+        Une flotte d'exception soigneusement sélectionnée.<br/>
+        Une expérience sans friction, du premier clic à la dernière courbe.
+      </p>
+      <div class="hero__cta">
+        <a href="#booking" class="btn btn--primary btn--lg">Réserver maintenant</a>
+        <a href="#fleet" class="btn btn--ghost btn--lg">Voir la flotte</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num" data-target="2400">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Clients satisfaits</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-target="48">0</span>
+          <span class="stat__label">Véhicules disponibles</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-target="99">0</span><span class="stat__plus">%</span>
+          <span class="stat__label">Taux de satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__card-wrap">
+        <div class="car-showcase">
+          <div class="car-showcase__glow"></div>
+          <svg class="car-svg" viewBox="0 0 700 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Voiture de luxe">
+            <!-- Shadow -->
+            <ellipse cx="350" cy="265" rx="280" ry="18" fill="url(#shadowGrad)" opacity="0.35"/>
+            <!-- Body -->
+            <path d="M90 195 Q95 160 130 145 L210 110 Q260 85 350 82 Q440 85 490 110 L570 145 Q605 160 610 195 Z" fill="url(#bodyGrad)"/>
+            <!-- Roof -->
+            <path d="M210 110 Q260 75 350 72 Q440 75 490 110 Q460 108 400 106 L300 106 Q240 108 210 110Z" fill="url(#roofGrad)"/>
+            <!-- Windows -->
+            <path d="M225 112 Q255 90 310 87 L310 112Z" fill="url(#glassGrad)" opacity="0.7"/>
+            <path d="M320 87 L380 87 L380 112 L320 112Z" fill="url(#glassGrad)" opacity="0.7"/>
+            <path d="M390 87 Q445 90 475 112 L390 112Z" fill="url(#glassGrad)" opacity="0.7"/>
+            <!-- Window frames -->
+            <path d="M215 112 Q248 88 312 86 L312 114 Q260 114 215 112Z" stroke="rgba(255,255,255,0.15)" stroke-width="1" fill="none"/>
+            <path d="M318 86 L382 86 L382 114 L318 114Z" stroke="rgba(255,255,255,0.15)" stroke-width="1" fill="none"/>
+            <path d="M388 86 Q452 88 485 112 L388 114Z" stroke="rgba(255,255,255,0.15)" stroke-width="1" fill="none"/>
+            <!-- Pillars -->
+            <line x1="315" y1="86" x2="315" y2="114" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+            <line x1="385" y1="86" x2="385" y2="114" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+            <!-- Body details / door lines -->
+            <line x1="150" y1="165" x2="550" y2="165" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <path d="M315 145 L315 195" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <path d="M385 145 L385 195" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <!-- Side mirror -->
+            <path d="M210 132 Q195 130 190 140 L212 142Z" fill="url(#bodyGrad2)"/>
+            <path d="M490 132 Q505 130 510 140 L488 142Z" fill="url(#bodyGrad2)"/>
+            <!-- Wheel wells -->
+            <ellipse cx="195" cy="197" rx="52" ry="16" fill="#0d0d12"/>
+            <ellipse cx="505" cy="197" rx="52" ry="16" fill="#0d0d12"/>
+            <!-- Wheels back -->
+            <circle cx="195" cy="200" r="44" fill="url(#wheelGrad)"/>
+            <circle cx="505" cy="200" r="44" fill="url(#wheelGrad)"/>
+            <!-- Tires -->
+            <circle cx="195" cy="200" r="44" fill="none" stroke="#1a1a24" stroke-width="12"/>
+            <circle cx="505" cy="200" r="44" fill="none" stroke="#1a1a24" stroke-width="12"/>
+            <!-- Rim spokes -->
+            <g transform="translate(195,200)">
+              <line x1="0" y1="-30" x2="0" y2="30" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="-30" y1="0" x2="30" y2="0" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="-21" y1="-21" x2="21" y2="21" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="21" y1="-21" x2="-21" y2="21" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="0" cy="0" r="9" fill="url(#hubGrad)"/>
+              <circle cx="0" cy="0" r="4" fill="#c8a96e"/>
+            </g>
+            <g transform="translate(505,200)">
+              <line x1="0" y1="-30" x2="0" y2="30" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="-30" y1="0" x2="30" y2="0" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="-21" y1="-21" x2="21" y2="21" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="21" y1="-21" x2="-21" y2="21" stroke="url(#spokeGrad)" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="0" cy="0" r="9" fill="url(#hubGrad)"/>
+              <circle cx="0" cy="0" r="4" fill="#c8a96e"/>
+            </g>
+            <!-- Front headlight -->
+            <path d="M575 155 Q608 158 618 175 L608 182 Q590 172 575 170Z" fill="url(#lightGrad)"/>
+            <path d="M578 160 Q605 162 614 173" stroke="#ffd97d" stroke-width="1" opacity="0.6" fill="none"/>
+            <!-- Rear light -->
+            <path d="M125 155 Q92 158 82 175 L92 182 Q110 172 125 170Z" fill="url(#rearLightGrad)"/>
+            <!-- Front bumper details -->
+            <path d="M590 192 Q618 188 622 200 Q618 210 590 207Z" fill="url(#bodyGrad2)" opacity="0.8"/>
+            <path d="M600 196 L615 196" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" stroke-linecap="round"/>
+            <!-- Rear bumper -->
+            <path d="M110 192 Q82 188 78 200 Q82 210 110 207Z" fill="url(#bodyGrad2)" opacity="0.8"/>
+            <!-- Highlight / shine -->
+            <path d="M230 115 Q350 100 470 115 Q350 108 230 115Z" fill="white" opacity="0.06"/>
+            <path d="M200 155 Q350 148 500 155" stroke="white" stroke-width="1" opacity="0.07" fill="none"/>
+            <defs>
+              <linearGradient id="bodyGrad" x1="350" y1="82" x2="350" y2="215" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2a2a3d"/>
+                <stop offset="50%" stop-color="#1e1e2e"/>
+                <stop offset="100%" stop-color="#141420"/>
+              </linearGradient>
+              <linearGradient id="bodyGrad2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#2a2a3d"/>
+                <stop offset="100%" stop-color="#1a1a28"/>
+              </linearGradient>
+              <linearGradient id="roofGrad" x1="350" y1="72" x2="350" y2="112" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#252535"/>
+                <stop offset="100%" stop-color="#1e1e2e"/>
+              </linearGradient>
+              <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7eb8f7" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="#3d7acc" stop-opacity="0.2"/>
+              </linearGradient>
+              <linearGradient id="wheelGrad" cx="40%" cy="35%" r="60%" gradientUnits="objectBoundingBox">
+                <stop offset="0%" stop-color="#2a2a3a"/>
+                <stop offset="100%" stop-color="#111118"/>
+              </linearGradient>
+              <radialGradient id="wheelGrad" cx="40%" cy="35%" r="60%">
+                <stop offset="0%" stop-color="#2a2a3a"/>
+                <stop offset="100%" stop-color="#111118"/>
+              </radialGradient>
+              <linearGradient id="spokeGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c8a96e"/>
+                <stop offset="50%" stop-color="#e8cc8a"/>
+                <stop offset="100%" stop-color="#c8a96e"/>
+              </linearGradient>
+              <radialGradient id="hubGrad" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#3a3a4a"/>
+                <stop offset="100%" stop-color="#1a1a25"/>
+              </radialGradient>
+              <linearGradient id="lightGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffd97d" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#ffe8a0" stop-opacity="0.8"/>
+              </linearGradient>
+              <linearGradient id="rearLightGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ff5555" stop-opacity="0.8"/>
+                <stop offset="100%" stop-color="#ff2222" stop-opacity="0.3"/>
+              </linearGradient>
+              <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#000010" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#000010" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+          </svg>
+          <div class="car-showcase__badge">
+            <div class="cb-dot"></div>
+            Disponible maintenant
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="scroll-pill">
+        <span>Défiler</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SEARCH / BOOKING BAR ────────────────────────────────── -->
+  <section class="booking" id="booking">
+    <div class="booking__inner">
+      <div class="booking__header">
+        <h2>Réservez votre véhicule</h2>
+        <p>Rapide, simple, sans frais cachés</p>
+      </div>
+      <form class="booking__form" id="bookingForm">
+        <div class="form-group">
+          <label class="form-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Lieu de prise en charge
+          </label>
+          <input class="form-input" type="text" placeholder="Paris, CDG, Orly…" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Date de départ
+          </label>
+          <input class="form-input" type="date" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Date de retour
+          </label>
+          <input class="form-input" type="date" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            Catégorie
+          </label>
+          <select class="form-input">
+            <option value="">Toutes catégories</option>
+            <option>Berline de luxe</option>
+            <option>SUV Premium</option>
+            <option>Sport &amp; Supercar</option>
+            <option>Cabriolet</option>
+            <option>Électrique</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          Rechercher
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ─── FLEET ─────────────────────────────────────────────────── -->
+  <section class="fleet" id="fleet">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Notre flotte</div>
+        <h2 class="section-title">Des véhicules d'exception</h2>
+        <p class="section-sub">Chaque voiture de notre flotte est sélectionnée pour son excellence, entretenue avec le plus grand soin.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="fleet__filters">
+        <button class="filter-btn filter-btn--active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="berline">Berline</button>
+        <button class="filter-btn" data-filter="suv">SUV</button>
+        <button class="filter-btn" data-filter="sport">Sport</button>
+        <button class="filter-btn" data-filter="electrique">Électrique</button>
+      </div>
+
+      <div class="fleet__grid">
+
+        <!-- Card 1 -->
+        <article class="car-card" data-category="berline">
+          <div class="car-card__img">
+            <div class="car-card__cat">Berline</div>
+            <div class="car-card__fav">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <svg class="car-card__svg" viewBox="0 0 400 160" fill="none">
+              <ellipse cx="200" cy="148" rx="165" ry="10" fill="#000" opacity="0.2"/>
+              <path d="M55 110 Q58 88 78 78 L128 58 Q162 44 200 43 Q238 44 272 58 L322 78 Q342 88 345 110 Z" fill="url(#c1body)"/>
+              <path d="M128 58 Q162 38 200 37 Q238 38 272 58 Q248 56 220 55 L180 55 Q152 56 128 58Z" fill="url(#c1roof)"/>
+              <path d="M138 59 Q158 44 193 42 L193 60Z" fill="#7eb8f7" opacity="0.5"/>
+              <path d="M200 42 L207 42 L207 60 L193 60Z" fill="#7eb8f7" opacity="0.5"/>
+              <path d="M207 42 Q242 44 262 59 L207 60Z" fill="#7eb8f7" opacity="0.5"/>
+              <circle cx="112" cy="115" r="27" fill="url(#cwheel)"/>
+              <circle cx="112" cy="115" r="27" fill="none" stroke="#0d0d12" stroke-width="7"/>
+              <g transform="translate(112,115)"><line x1="0" y1="-18" x2="0" y2="18" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><line x1="-18" y1="0" x2="18" y2="0" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><line x1="-13" y1="-13" x2="13" y2="13" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><line x1="13" y1="-13" x2="-13" y2="13" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="0" r="5" fill="#1e1e2e"/><circle cx="0" cy="0" r="2" fill="#c8a96e"/></g>
+              <circle cx="288" cy="115" r="27" fill="url(#cwheel)"/>
+              <circle cx="288" cy="115" r="27" fill="none" stroke="#0d0d12" stroke-width="7"/>
+              <g transform="translate(288,115)"><line x1="0" y1="-18" x2="0" y2="18" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><line x1="-18" y1="0" x2="18" y2="0" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><line x1="-13" y1="-13" x2="13" y2="13" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><line x1="13" y1="-13" x2="-13" y2="13" stroke="#c8a96e" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="0" r="5" fill="#1e1e2e"/><circle cx="0" cy="0" r="2" fill="#c8a96e"/></g>
+              <defs>
+                <linearGradient id="c1body" x1="200" y1="43" x2="200" y2="130" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#2d2d42"/><stop offset="100%" stop-color="#1a1a28"/></linearGradient>
+                <linearGradient id="c1roof" x1="200" y1="37" x2="200" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#28283c"/><stop offset="100%" stop-color="#22223a"/></linearGradient>
+                <radialGradient id="cwheel" cx="38%" cy="35%" r="60%"><stop offset="0%" stop-color="#2a2a3a"/><stop offset="100%" stop-color="#111118"/></radialGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="car-card__body">
+            <div class="car-card__top">
+              <h3 class="car-card__name">Mercedes-Benz S-Class</h3>
+              <div class="car-card__rate">
+                <span class="rate-num">180</span>
+                <span class="rate-unit">€ / jour</span>
+              </div>
+            </div>
+            <div class="car-card__tags">
+              <span class="tag">Automatique</span>
+              <span class="tag">5 places</span>
+              <span class="tag">Hybride</span>
+            </div>
+            <div class="car-card__specs">
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>450 ch</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>0–100 en 4.6s</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Garantie incluse</div>
+            </div>
+            <a href="#booking" class="btn btn--primary btn--full">Réserver ce véhicule</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="car-card car-card--featured" data-category="sport">
+          <div class="car-card__img">
+            <div class="car-card__cat">Sport · ⭐ Coup de cœur</div>
+            <div class="car-card__fav car-card__fav--active">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <svg class="car-card__svg" viewBox="0 0 400 160" fill="none">
+              <ellipse cx="200" cy="148" rx="165" ry="10" fill="#c8a96e" opacity="0.15"/>
+              <path d="M42 118 Q46 92 70 80 L130 54 Q166 38 200 37 Q234 38 270 54 L330 80 Q354 92 358 118 Z" fill="url(#c2body)"/>
+              <path d="M130 54 Q166 33 200 32 Q234 33 270 54 Q245 52 215 51 L185 51 Q155 52 130 54Z" fill="url(#c2roof)"/>
+              <path d="M143 55 Q165 40 196 38 L196 56Z" fill="#ffd97d" opacity="0.3"/>
+              <path d="M204 38 L204 56 L196 56 L196 38Z" fill="#ffd97d" opacity="0.3"/>
+              <path d="M204 38 Q235 40 257 55 L204 56Z" fill="#ffd97d" opacity="0.3"/>
+              <circle cx="108" cy="120" r="28" fill="url(#c2wheel)"/>
+              <circle cx="108" cy="120" r="28" fill="none" stroke="#0a0a10" stroke-width="8"/>
+              <g transform="translate(108,120)"><line x1="0" y1="-19" x2="0" y2="19" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-19" y1="0" x2="19" y2="0" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-13" y1="-13" x2="13" y2="13" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="-13" x2="-13" y2="13" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><circle cx="0" cy="0" r="6" fill="#1a1a20"/><circle cx="0" cy="0" r="2.5" fill="#c8a96e"/></g>
+              <circle cx="292" cy="120" r="28" fill="url(#c2wheel)"/>
+              <circle cx="292" cy="120" r="28" fill="none" stroke="#0a0a10" stroke-width="8"/>
+              <g transform="translate(292,120)"><line x1="0" y1="-19" x2="0" y2="19" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-19" y1="0" x2="19" y2="0" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-13" y1="-13" x2="13" y2="13" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="-13" x2="-13" y2="13" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><circle cx="0" cy="0" r="6" fill="#1a1a20"/><circle cx="0" cy="0" r="2.5" fill="#c8a96e"/></g>
+              <!-- Spoiler -->
+              <rect x="55" y="108" width="10" height="3" rx="1.5" fill="#c8a96e" opacity="0.6"/>
+              <rect x="46" y="106" width="24" height="4" rx="2" fill="#c8a96e" opacity="0.4"/>
+              <defs>
+                <linearGradient id="c2body" x1="200" y1="37" x2="200" y2="135" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#8B0000"/><stop offset="40%" stop-color="#6d0000"/><stop offset="100%" stop-color="#3d0000"/></linearGradient>
+                <linearGradient id="c2roof" x1="200" y1="32" x2="200" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7a0000"/><stop offset="100%" stop-color="#5a0000"/></linearGradient>
+                <radialGradient id="c2wheel" cx="38%" cy="35%" r="60%"><stop offset="0%" stop-color="#2a2a3a"/><stop offset="100%" stop-color="#0a0a10"/></radialGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="car-card__body">
+            <div class="car-card__top">
+              <h3 class="car-card__name">Porsche 911 Carrera S</h3>
+              <div class="car-card__rate">
+                <span class="rate-num">350</span>
+                <span class="rate-unit">€ / jour</span>
+              </div>
+            </div>
+            <div class="car-card__tags">
+              <span class="tag tag--gold">PDK 8 vit.</span>
+              <span class="tag">2 places</span>
+              <span class="tag">Essence</span>
+            </div>
+            <div class="car-card__specs">
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>450 ch</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>0–100 en 3.5s</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Assurance Premium</div>
+            </div>
+            <a href="#booking" class="btn btn--gold btn--full">Réserver ce véhicule</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="car-card" data-category="suv">
+          <div class="car-card__img">
+            <div class="car-card__cat">SUV</div>
+            <div class="car-card__fav">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <svg class="car-card__svg" viewBox="0 0 400 160" fill="none">
+              <ellipse cx="200" cy="148" rx="165" ry="10" fill="#000" opacity="0.2"/>
+              <path d="M48 118 Q50 88 78 72 L140 50 Q170 40 200 39 Q230 40 260 50 L322 72 Q350 88 352 118 Z" fill="url(#c3body)"/>
+              <path d="M140 50 Q170 35 200 34 Q230 35 260 50 Q240 48 215 47 L185 47 Q160 48 140 50Z" fill="url(#c3roof)"/>
+              <path d="M152 51 Q172 39 197 37 L197 52Z" fill="#7eb8f7" opacity="0.45"/>
+              <path d="M203 37 L203 52 L197 52 L197 37Z" fill="#7eb8f7" opacity="0.45"/>
+              <path d="M203 37 Q228 39 248 51 L203 52Z" fill="#7eb8f7" opacity="0.45"/>
+              <circle cx="110" cy="120" r="30" fill="url(#c3wheel)"/>
+              <circle cx="110" cy="120" r="30" fill="none" stroke="#0d0d12" stroke-width="8"/>
+              <g transform="translate(110,120)"><line x1="0" y1="-20" x2="0" y2="20" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-20" y1="0" x2="20" y2="0" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-14" y1="-14" x2="14" y2="14" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="14" y1="-14" x2="-14" y2="14" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><circle cx="0" cy="0" r="6" fill="#1e1e2e"/><circle cx="0" cy="0" r="2.5" fill="#c8a96e"/></g>
+              <circle cx="290" cy="120" r="30" fill="url(#c3wheel)"/>
+              <circle cx="290" cy="120" r="30" fill="none" stroke="#0d0d12" stroke-width="8"/>
+              <g transform="translate(290,120)"><line x1="0" y1="-20" x2="0" y2="20" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-20" y1="0" x2="20" y2="0" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="-14" y1="-14" x2="14" y2="14" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><line x1="14" y1="-14" x2="-14" y2="14" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/><circle cx="0" cy="0" r="6" fill="#1e1e2e"/><circle cx="0" cy="0" r="2.5" fill="#c8a96e"/></g>
+              <!-- Roof rack -->
+              <rect x="155" y="32" width="90" height="4" rx="2" fill="#2a2a3a"/>
+              <defs>
+                <linearGradient id="c3body" x1="200" y1="39" x2="200" y2="135" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#1a2a3a"/><stop offset="100%" stop-color="#0d1a24"/></linearGradient>
+                <linearGradient id="c3roof" x1="200" y1="34" x2="200" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#162030"/><stop offset="100%" stop-color="#0f1820"/></linearGradient>
+                <radialGradient id="c3wheel" cx="38%" cy="35%" r="60%"><stop offset="0%" stop-color="#2a2a3a"/><stop offset="100%" stop-color="#111118"/></radialGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="car-card__body">
+            <div class="car-card__top">
+              <h3 class="car-card__name">BMW X7 xDrive40i</h3>
+              <div class="car-card__rate">
+                <span class="rate-num">240</span>
+                <span class="rate-unit">€ / jour</span>
+              </div>
+            </div>
+            <div class="car-card__tags">
+              <span class="tag">Automatique</span>
+              <span class="tag">7 places</span>
+              <span class="tag">4x4</span>
+            </div>
+            <div class="car-card__specs">
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>340 ch</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>0–100 en 5.8s</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>GPS & Wifi</div>
+            </div>
+            <a href="#booking" class="btn btn--primary btn--full">Réserver ce véhicule</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="car-card" data-category="electrique">
+          <div class="car-card__img">
+            <div class="car-card__cat">Électrique</div>
+            <div class="car-card__fav">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <svg class="car-card__svg" viewBox="0 0 400 160" fill="none">
+              <ellipse cx="200" cy="148" rx="165" ry="10" fill="#00d4aa" opacity="0.12"/>
+              <path d="M52 116 Q55 90 80 76 L138 54 Q168 42 200 41 Q232 42 262 54 L320 76 Q345 90 348 116 Z" fill="url(#c4body)"/>
+              <path d="M138 54 Q168 38 200 37 Q232 38 262 54 Q242 52 215 51 L185 51 Q158 52 138 54Z" fill="url(#c4roof)"/>
+              <path d="M150 55 Q170 42 197 40 L197 56Z" fill="#7eb8f7" opacity="0.5"/>
+              <path d="M203 40 L203 56 L197 56 L197 40Z" fill="#7eb8f7" opacity="0.5"/>
+              <path d="M203 40 Q230 42 250 55 L203 56Z" fill="#7eb8f7" opacity="0.5"/>
+              <!-- EV charge port -->
+              <rect x="348" y="88" width="8" height="10" rx="2" fill="#00d4aa" opacity="0.6"/>
+              <circle cx="112" cy="118" r="27" fill="url(#c4wheel)"/>
+              <circle cx="112" cy="118" r="27" fill="none" stroke="#0d0d12" stroke-width="7"/>
+              <g transform="translate(112,118)"><line x1="0" y1="-18" x2="0" y2="18" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><line x1="-18" y1="0" x2="18" y2="0" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><line x1="-13" y1="-13" x2="13" y2="13" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><line x1="13" y1="-13" x2="-13" y2="13" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="0" r="5" fill="#1e1e2e"/><circle cx="0" cy="0" r="2" fill="#00d4aa"/></g>
+              <circle cx="288" cy="118" r="27" fill="url(#c4wheel)"/>
+              <circle cx="288" cy="118" r="27" fill="none" stroke="#0d0d12" stroke-width="7"/>
+              <g transform="translate(288,118)"><line x1="0" y1="-18" x2="0" y2="18" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><line x1="-18" y1="0" x2="18" y2="0" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><line x1="-13" y1="-13" x2="13" y2="13" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><line x1="13" y1="-13" x2="-13" y2="13" stroke="#00d4aa" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="0" r="5" fill="#1e1e2e"/><circle cx="0" cy="0" r="2" fill="#00d4aa"/></g>
+              <defs>
+                <linearGradient id="c4body" x1="200" y1="41" x2="200" y2="130" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#1a2d2a"/><stop offset="100%" stop-color="#0d1a18"/></linearGradient>
+                <linearGradient id="c4roof" x1="200" y1="37" x2="200" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#152420"/><stop offset="100%" stop-color="#101c1a"/></linearGradient>
+                <radialGradient id="c4wheel" cx="38%" cy="35%" r="60%"><stop offset="0%" stop-color="#1a2d2a"/><stop offset="100%" stop-color="#0a100f"/></radialGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="car-card__body">
+            <div class="car-card__top">
+              <h3 class="car-card__name">Tesla Model S Plaid</h3>
+              <div class="car-card__rate">
+                <span class="rate-num">280</span>
+                <span class="rate-unit">€ / jour</span>
+              </div>
+            </div>
+            <div class="car-card__tags">
+              <span class="tag tag--green">Électrique</span>
+              <span class="tag">5 places</span>
+              <span class="tag">Autopilot</span>
+            </div>
+            <div class="car-card__specs">
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>1 020 ch</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>0–100 en 2.1s</div>
+              <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15a4 4 0 0 0 4 4h9a5 5 0 1 0-.1-9.999 5.002 5.002 0 0 0-9.78 2.096A4.001 4.001 0 0 0 3 15z"/></svg>Recharge incluse</div>
+            </div>
+            <a href="#booking" class="btn btn--primary btn--full">Réserver ce véhicule</a>
+          </div>
+        </article>
+
+      </div>
+      <div class="fleet__more">
+        <a href="#booking" class="btn btn--outline">Voir toute la flotte (48 véhicules)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY US ─────────────────────────────────────────────────── -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Nos engagements</div>
+        <h2 class="section-title">L'excellence à chaque étape</h2>
+        <p class="section-sub">De la réservation au retour, nous nous engageons à vous offrir une expérience sans égale.</p>
+      </div>
+      <div class="why__grid">
+        <div class="why-card">
+          <div class="why-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Véhicules certifiés</h3>
+          <p>Chaque voiture passe une inspection complète en 120 points avant chaque location. Zéro compromis sur votre sécurité.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Disponible 24h/24</h3>
+          <p>Notre équipe de conciergerie est disponible à toute heure pour répondre à vos besoins et gérer l'imprévu.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12V22H4V12"/><path d="M22 7H2v5h20V7z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          </div>
+          <h3>Livraison offerte</h3>
+          <p>Nous livrons votre véhicule à l'adresse de votre choix, à l'hôtel, à l'aéroport ou à domicile, sans surcoût.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Prix transparents</h3>
+          <p>Pas de frais cachés, pas de mauvaise surprise. Le prix affiché est le prix final, assurance tous risques incluse.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3>Conciergerie dédiée</h3>
+          <p>Un conseiller personnel s'occupe de tout : itinéraires, recommandations, extensions de location à la demande.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <h3>Programme fidélité</h3>
+          <p>Chaque location vous rapproche d'avantages exclusifs : surclassements gratuits, accès prioritaire aux nouveautés.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROCESS ────────────────────────────────────────────────── -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">En 3 étapes</div>
+        <h2 class="section-title">Simple comme bonjour</h2>
+      </div>
+      <div class="process__steps">
+        <div class="process-step">
+          <div class="process-step__num">01</div>
+          <div class="process-step__line"></div>
+          <div class="process-step__content">
+            <div class="process-step__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </div>
+            <h3>Choisissez</h3>
+            <p>Parcourez notre flotte, filtrez par catégorie, comparez les caractéristiques et sélectionnez le véhicule parfait pour votre escapade.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">02</div>
+          <div class="process-step__line"></div>
+          <div class="process-step__content">
+            <div class="process-step__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Réservez</h3>
+            <p>Indiquez vos dates, votre lieu de prise en charge et finalisez votre réservation en moins de 2 minutes, 100% en ligne.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="process-step__num">03</div>
+          <div class="process-step__line process-step__line--last"></div>
+          <div class="process-step__content">
+            <div class="process-step__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.07 6.07l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
+            </div>
+            <h3>Profitez</h3>
+            <p>Nous livrons votre véhicule à l'heure convenue, prêt à partir. À vous la route, l'horizon vous appartient.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ────────────────────────────────────────────── -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Ils nous font confiance</div>
+        <h2 class="section-title">Ce que disent nos clients</h2>
+      </div>
+      <div class="testi__grid">
+        <div class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <blockquote>"Une expérience absolument irréprochable. La Porsche était impeccable, la livraison à l'heure. Je ne ferai plus jamais de location classique."</blockquote>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="background:linear-gradient(135deg,#c8a96e,#e8cc8a)">AM</div>
+            <div>
+              <div class="testi-card__name">Alexandre M.</div>
+              <div class="testi-card__role">CEO · Paris</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card testi-card--featured">
+          <div class="testi-card__stars">★★★★★</div>
+          <blockquote>"Le service conciergerie a géré tous les détails de notre week-end. La Tesla était chargée à 100%, le GPS programmé. Tout était parfait, vraiment."</blockquote>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="background:linear-gradient(135deg,#6e9bc8,#8ab8e8)">SB</div>
+            <div>
+              <div class="testi-card__name">Sophie B.</div>
+              <div class="testi-card__role">Architecte · Lyon</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <blockquote>"Prix transparents, voiture magnifique, équipe réactive. AURA a transformé mon voyage d'affaires en véritable plaisir de conduire."</blockquote>
+          <div class="testi-card__author">
+            <div class="testi-card__avatar" style="background:linear-gradient(135deg,#c86e9b,#e88ab8)">RL</div>
+            <div>
+              <div class="testi-card__name">Romain L.</div>
+              <div class="testi-card__role">Entrepreneur · Bordeaux</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA BANNER ───────────────────────────────────────────────── -->
+  <section class="cta-banner">
+    <div class="cta-banner__orb"></div>
+    <div class="cta-banner__inner">
+      <div class="section-tag section-tag--light">Offre limitée</div>
+      <h2>Votre première location<br/><em>avec -20% de réduction</em></h2>
+      <p>Utilisez le code <strong>AURA20</strong> lors de votre première réservation et profitez d'une remise immédiate.</p>
+      <div class="cta-banner__actions">
+        <a href="#booking" class="btn btn--gold btn--lg">Profiter de l'offre</a>
+        <a href="tel:+33123456789" class="btn btn--ghost btn--lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.07 6.07l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
+          Nous appeler
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo footer__logo">
+          <span class="nav__logo-icon">◆</span>
+          AURA
+        </a>
+        <p>La référence de la location de véhicules premium en France. Parce que chaque trajet mérite l'exception.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Flotte</h4>
+          <ul>
+            <li><a href="#fleet">Berlines de luxe</a></li>
+            <li><a href="#fleet">SUV Premium</a></li>
+            <li><a href="#fleet">Sport & Supercar</a></li>
+            <li><a href="#fleet">Électriques</a></li>
+            <li><a href="#fleet">Cabriolets</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Livraison à domicile</a></li>
+            <li><a href="#">Chauffeur privé</a></li>
+            <li><a href="#">Événements</a></li>
+            <li><a href="#">Forfait entreprise</a></li>
+            <li><a href="#">Programme fidélité</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+33123456789">+33 1 23 45 67 89</a></li>
+            <li><a href="mailto:bonjour@aura-rental.fr">bonjour@aura-rental.fr</a></li>
+            <li><a href="#">12 Av. Montaigne, Paris 8e</a></li>
+            <li><a href="#">Lun–Dim · 7h–22h</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 AURA · Location de Voiture Premium. Tous droits réservés.</p>
+      <div class="footer__legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">CGU</a>
+        <a href="#">Confidentialité</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
